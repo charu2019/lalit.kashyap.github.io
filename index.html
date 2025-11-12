@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lalit Kashyap | Lead Java Engineer Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- AOS (Animate On Scroll) Library -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-color: #0f172a;
+      --text-color: #e2e8f0;
+      --accent-color: #38bdf8;
+      --card-bg: #1e293b;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem;
+      background: linear-gradient(180deg, #0f172a, #1e293b);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(8px);
+    }
+
+    header h1 {
+      font-size: 2.6rem;
+      color: var(--accent-color);
+      font-weight: 600;
+    }
+
+    header p {
+      color: #94a3b8;
+      font-size: 1.1rem;
+      margin-top: 0.5rem;
+    }
+
+    nav {
+      margin-top: 1.2rem;
+    }
+
+    nav a {
+      color: var(--text-color);
+      margin: 0 1rem;
+      text-decoration: none;
+      transition: color 0.3s ease;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--accent-color);
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+    }
+
+    h2 {
+      color: var(--accent-color);
+      margin-bottom: 1rem;
+      border-left: 4px solid var(--accent-color);
+      padding-left: 10px;
+      font-size: 1.5rem;
+    }
+
+    .about p {
+      color: #cbd5e1;
+      font-size: 1.05rem;
+    }
+
+    .skills ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      list-style: none;
+    }
+
+    .skills li {
+      background: var(--card-bg);
+      padding: 10px 18px;
+      border-radius: 20px;
+      color: var(--accent-color);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+    }
+
+    .skills li:hover {
+      background: var(--accent-color);
+      color: #0f172a;
+      transform: translateY(-3px);
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .project-card {
+      background: var(--card-bg);
+      padding: 1.2rem;
+      border-radius: 12px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      transform: translateY(0);
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 25px rgba(56, 189, 248, 0.15);
+    }
+
+    .project-card h3 {
+      color: var(--accent-color);
+      margin-bottom: 0.5rem;
+    }
+
+    .project-card p {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #94a3b8;
+      border-top: 1px solid #1e293b;
+      margin-top: 4rem;
+      font-size: 0.9rem;
+    }
+
+    .contact a {
+      color: var(--accent-color);
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      nav a {
+        margin: 0 0.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header data-aos="fade-down" data-aos-duration="1000">
+    <h1>Lalit Kashyap</h1>
+    <p>Lead Java Engineer | Microservices | AWS | Spring Boot</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about" class="about" data-aos="fade-up" data-aos-duration="1000">
+    <h2>About Me</h2>
+    <p>
+      Innovative and results-driven <strong>Lead Java Engineer</strong> with over 12 years of experience in the full software development lifecycle, 
+      specializing in <strong>Java, Microservices Architecture, and Cloud Integration (AWS)</strong>. Proven track record in modernizing 
+      enterprise systems, optimizing performance, and driving technical excellence through database migrations and observability improvements. 
+      Led multiple modernization initiatives including migrations from <strong>MySQL to MongoDB</strong> and <strong>Couchbase to Capella</strong>, 
+      achieving up to 50% cost reduction. Passionate about building scalable, maintainable, and high-performing systems.
+    </p>
+  </section>
+
+  <section id="skills" class="skills" data-aos="fade-up" data-aos-duration="1000">
+    <h2>Skills & Technologies</h2>
+    <ul>
+      <li>Java 8–17</li>
+      <li>Spring Boot / Spring Cloud / Spring Reactive</li>
+      <li>Microservices</li>
+      <li>Angular</li>
+      <li>AWS (EC2, S3, Lambda, DynamoDB, SQS, CloudWatch)</li>
+      <li>MongoDB / DynamoDB / Couchbase / MySQL / PostgreSQL</li>
+      <li>Docker & Kubernetes</li>
+      <li>Jenkins / Git / Maven / Gradle</li>
+      <li>Kafka / RabbitMQ</li>
+      <li>JUnit / Mockito / SonarQube</li>
+      <li>CI/CD</li>
+      <li>Agile & Scrum</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="projects-section" data-aos="fade-up" data-aos-duration="1000">
+    <h2>Key Projects</h2>
+    <div class="projects">
+      <div class="project-card" data-aos="fade-right" data-aos-delay="200">
+        <h3>Revel – Pearson EdTech Platform</h3>
+        <p>
+          Modernized and upgraded 30+ microservices to Spring Boot 3.4 and Java 17 for improved scalability. 
+          Implemented <strong>centralized observability</strong> using AWS Distro for OpenTelemetry (ADOT), 
+          integrating metrics, traces, and logs into CloudWatch dashboards. Migrated data from <strong>Couchbase to Capella</strong> 
+          and introduced structured logging for POST payloads to improve debugging efficiency.
+        </p>
+      </div>
+
+      <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+        <h3>Winni – E-Commerce Gifting Platform</h3>
+        <p>
+          Designed and developed microservices for one of India’s top 3 gifting e-commerce companies. 
+          Led catalog migration from <strong>MySQL to MongoDB</strong>, reducing infrastructure cost by 50%. 
+          Integrated <strong>Algolia Search</strong>, implemented <strong>Saga pattern</strong> and <strong>gRPC</strong> for efficient service communication, 
+          and enhanced payment gateway functionality.
+        </p>
+      </div>
+
+      <div class="project-card" data-aos="fade-left" data-aos-delay="400">
+        <h3>DgSaaS – Cloud Data Protection</h3>
+        <p>
+          Developed and deployed cloud-based microservices on AWS for data detection and masking on RDS and S3. 
+          Implemented <strong>Single Sign-On (SSO)</strong> using Auth0, integrated GraphQL APIs, 
+          and containerized services using Docker. Contributed to <strong>Agile ceremonies</strong> as Scrum Master.
+        </p>
+      </div>
+
+      <div class="project-card" data-aos="fade-up" data-aos-delay="500">
+        <h3>DgSecure – Data Discovery & Encryption</h3>
+        <p>
+          Built RESTful web services for data protection, encryption, and identity management across multiple databases 
+          (PostgreSQL, Oracle, SQLServer, MySQL). Improved application performance through <strong>JProfiler analysis</strong> and 
+          upgraded build systems from Ant to Gradle for efficiency.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" data-aos="fade-up" data-aos-duration="1000">
+    <h2>Contact</h2>
+    <p>
+      📍 Zirakpur, Punjab, India <br>
+      📞 +91 84277 32076 <br>
+      📧 Email: <a href="mailto:lalit3440@gmail.com">lalit3440@gmail.com</a> <br>
+      💼 LinkedIn: <a href="https://www.linkedin.com/in/lalit-kashyap-458a53110" target="_blank">linkedin.com/in/lalit-kashyap-458a53110</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Lalit Kashyap | Lead Java Engineer. All Rights Reserved.</p>
+  </footer>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      once: true,
+      offset: 100,
+    });
+  </script>
+</body>
+</html>
